@@ -1,0 +1,31 @@
+award,season,model,predicted_top_three,actual_top_three,correct_players
+MVP,2021,Linear Regression,Nikola Jokić | Giannis Antetokounmpo | Luka Dončić,Nikola Jokić | Joel Embiid | Stephen Curry,1
+MVP,2022,Linear Regression,Nikola Jokić | Giannis Antetokounmpo | Joel Embiid,Nikola Jokić | Joel Embiid | Giannis Antetokounmpo,3
+MVP,2023,Linear Regression,Nikola Jokić | Luka Dončić | Giannis Antetokounmpo,Joel Embiid | Nikola Jokić | Giannis Antetokounmpo,2
+MVP,2024,Linear Regression,Nikola Jokić | Luka Dončić | Giannis Antetokounmpo,Nikola Jokić | Shai Gilgeous-Alexander | Luka Dončić,2
+MVP,2025,Linear Regression,Nikola Jokić | Shai Gilgeous-Alexander | Giannis Antetokounmpo,Shai Gilgeous-Alexander | Nikola Jokić | Giannis Antetokounmpo,3
+MVP,2021,Random Forest,Nikola Jokić | Giannis Antetokounmpo | Stephen Curry,Nikola Jokić | Joel Embiid | Stephen Curry,2
+MVP,2022,Random Forest,Giannis Antetokounmpo | Nikola Jokić | Joel Embiid,Nikola Jokić | Joel Embiid | Giannis Antetokounmpo,3
+MVP,2023,Random Forest,Nikola Jokić | Joel Embiid | Luka Dončić,Joel Embiid | Nikola Jokić | Giannis Antetokounmpo,2
+MVP,2024,Random Forest,Nikola Jokić | Giannis Antetokounmpo | Shai Gilgeous-Alexander,Nikola Jokić | Shai Gilgeous-Alexander | Luka Dončić,2
+MVP,2025,Random Forest,Shai Gilgeous-Alexander | Nikola Jokić | Giannis Antetokounmpo,Shai Gilgeous-Alexander | Nikola Jokić | Giannis Antetokounmpo,3
+MVP,2021,PPG baseline,Stephen Curry | Bradley Beal | Damian Lillard,Nikola Jokić | Joel Embiid | Stephen Curry,1
+MVP,2022,PPG baseline,Joel Embiid | LeBron James | Giannis Antetokounmpo,Nikola Jokić | Joel Embiid | Giannis Antetokounmpo,2
+MVP,2023,PPG baseline,Joel Embiid | Luka Dončić | Damian Lillard,Joel Embiid | Nikola Jokić | Giannis Antetokounmpo,1
+MVP,2024,PPG baseline,Luka Dončić | Giannis Antetokounmpo | Shai Gilgeous-Alexander,Nikola Jokić | Shai Gilgeous-Alexander | Luka Dončić,2
+MVP,2025,PPG baseline,Shai Gilgeous-Alexander | Giannis Antetokounmpo | Nikola Jokić,Shai Gilgeous-Alexander | Nikola Jokić | Giannis Antetokounmpo,3
+DPOY,2021,Linear Regression,Rudy Gobert | Myles Turner | Giannis Antetokounmpo,Rudy Gobert | Ben Simmons | Draymond Green,1
+DPOY,2022,Linear Regression,Rudy Gobert | Giannis Antetokounmpo | Evan Mobley,Marcus Smart | Mikal Bridges | Rudy Gobert,1
+DPOY,2023,Linear Regression,Anthony Davis | Brook Lopez | Giannis Antetokounmpo,Jaren Jackson Jr. | Brook Lopez | Evan Mobley,1
+DPOY,2024,Linear Regression,Anthony Davis | Victor Wembanyama | Rudy Gobert,Rudy Gobert | Victor Wembanyama | Bam Adebayo,2
+DPOY,2025,Linear Regression,Victor Wembanyama | Giannis Antetokounmpo | Anthony Davis,Evan Mobley | Dyson Daniels | Draymond Green,0
+DPOY,2021,Random Forest,Rudy Gobert | Nerlens Noel | Matisse Thybulle,Rudy Gobert | Ben Simmons | Draymond Green,1
+DPOY,2022,Random Forest,Nikola Jokić | Draymond Green | Robert Williams,Marcus Smart | Mikal Bridges | Rudy Gobert,0
+DPOY,2023,Random Forest,Nikola Jokić | Myles Turner | Walker Kessler,Jaren Jackson Jr. | Brook Lopez | Evan Mobley,0
+DPOY,2024,Random Forest,Nikola Jokić | Victor Wembanyama | Rudy Gobert,Rudy Gobert | Victor Wembanyama | Bam Adebayo,2
+DPOY,2025,Random Forest,Victor Wembanyama | Shai Gilgeous-Alexander | Dyson Daniels,Evan Mobley | Dyson Daniels | Draymond Green,1
+DPOY,2021,Steals + blocks baseline,Myles Turner | Rudy Gobert | Nerlens Noel,Rudy Gobert | Ben Simmons | Draymond Green,1
+DPOY,2022,Steals + blocks baseline,Myles Turner | Jaren Jackson Jr. | Robert Williams,Marcus Smart | Mikal Bridges | Rudy Gobert,0
+DPOY,2023,Steals + blocks baseline,Jaren Jackson Jr. | Nic Claxton | Anthony Davis,Jaren Jackson Jr. | Brook Lopez | Evan Mobley,1
+DPOY,2024,Steals + blocks baseline,Victor Wembanyama | Anthony Davis | Daniel Gafford,Rudy Gobert | Victor Wembanyama | Bam Adebayo,1
+DPOY,2025,Steals + blocks baseline,Victor Wembanyama | Dyson Daniels | Anthony Davis,Evan Mobley | Dyson Daniels | Draymond Green,1
