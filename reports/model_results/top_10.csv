@@ -1,0 +1,301 @@
+award,season,model,rank,player,predicted_share,actual_share
+MVP,2021,Linear Regression,1,Nikola Jokić,0.3081,0.961
+MVP,2021,Linear Regression,2,Giannis Antetokounmpo,0.1914,0.345
+MVP,2021,Linear Regression,3,Luka Dončić,0.1743,0.042
+MVP,2021,Linear Regression,4,Stephen Curry,0.163,0.449
+MVP,2021,Linear Regression,5,Damian Lillard,0.1621,0.038
+MVP,2021,Linear Regression,6,Russell Westbrook,0.1297,0.005
+MVP,2021,Linear Regression,7,Nikola Vučević,0.1153,0.0
+MVP,2021,Linear Regression,8,James Wiseman,0.1146,0.0
+MVP,2021,Linear Regression,9,Julius Randle,0.1034,0.02
+MVP,2021,Linear Regression,10,Domantas Sabonis,0.1005,0.0
+MVP,2022,Linear Regression,1,Nikola Jokić,0.3593,0.875
+MVP,2022,Linear Regression,2,Giannis Antetokounmpo,0.278,0.595
+MVP,2022,Linear Regression,3,Joel Embiid,0.2028,0.706
+MVP,2022,Linear Regression,4,Luka Dončić,0.177,0.146
+MVP,2022,Linear Regression,5,Trae Young,0.1602,0.0
+MVP,2022,Linear Regression,6,Karl-Anthony Towns,0.1348,0.0
+MVP,2022,Linear Regression,7,Jayson Tatum,0.1321,0.043
+MVP,2022,Linear Regression,8,LeBron James,0.1197,0.001
+MVP,2022,Linear Regression,9,Kevin Durant,0.1192,0.001
+MVP,2022,Linear Regression,10,Dejounte Murray,0.1127,0.0
+MVP,2023,Linear Regression,1,Nikola Jokić,0.298,0.674
+MVP,2023,Linear Regression,2,Luka Dončić,0.2333,0.01
+MVP,2023,Linear Regression,3,Giannis Antetokounmpo,0.2165,0.606
+MVP,2023,Linear Regression,4,Joel Embiid,0.211,0.915
+MVP,2023,Linear Regression,5,Domantas Sabonis,0.2047,0.027
+MVP,2023,Linear Regression,6,Shai Gilgeous-Alexander,0.1849,0.046
+MVP,2023,Linear Regression,7,Jayson Tatum,0.1651,0.28
+MVP,2023,Linear Regression,8,Julius Randle,0.1402,0.0
+MVP,2023,Linear Regression,9,Damian Lillard,0.1324,0.0
+MVP,2023,Linear Regression,10,Jimmy Butler,0.1258,0.003
+MVP,2024,Linear Regression,1,Nikola Jokić,0.4204,0.935
+MVP,2024,Linear Regression,2,Luka Dončić,0.3311,0.572
+MVP,2024,Linear Regression,3,Giannis Antetokounmpo,0.2996,0.194
+MVP,2024,Linear Regression,4,Shai Gilgeous-Alexander,0.2528,0.646
+MVP,2024,Linear Regression,5,Domantas Sabonis,0.245,0.003
+MVP,2024,Linear Regression,6,Jalen Brunson,0.1978,0.143
+MVP,2024,Linear Regression,7,LeBron James,0.1874,0.0
+MVP,2024,Linear Regression,8,Jayson Tatum,0.1492,0.087
+MVP,2024,Linear Regression,9,Anthony Davis,0.1475,0.0
+MVP,2024,Linear Regression,10,Stephen Curry,0.134,0.0
+MVP,2025,Linear Regression,1,Nikola Jokić,0.3767,0.787
+MVP,2025,Linear Regression,2,Shai Gilgeous-Alexander,0.3233,0.913
+MVP,2025,Linear Regression,3,Giannis Antetokounmpo,0.2475,0.47
+MVP,2025,Linear Regression,4,Jayson Tatum,0.1563,0.311
+MVP,2025,Linear Regression,5,LeBron James,0.1518,0.016
+MVP,2025,Linear Regression,6,Anthony Edwards,0.1404,0.012
+MVP,2025,Linear Regression,7,Domantas Sabonis,0.1311,0.0
+MVP,2025,Linear Regression,8,Stephen Curry,0.1192,0.002
+MVP,2025,Linear Regression,9,James Harden,0.1179,0.001
+MVP,2025,Linear Regression,10,Alperen Şengün,0.1178,0.0
+MVP,2021,Random Forest,1,Nikola Jokić,0.6781,0.961
+MVP,2021,Random Forest,2,Giannis Antetokounmpo,0.274,0.345
+MVP,2021,Random Forest,3,Stephen Curry,0.2388,0.449
+MVP,2021,Random Forest,4,Joel Embiid,0.1975,0.58
+MVP,2021,Random Forest,5,Damian Lillard,0.0967,0.038
+MVP,2021,Random Forest,6,Zion Williamson,0.0488,0.0
+MVP,2021,Random Forest,7,Bradley Beal,0.0486,0.0
+MVP,2021,Random Forest,8,Luka Dončić,0.0447,0.042
+MVP,2021,Random Forest,9,Jimmy Butler,0.0165,0.0
+MVP,2021,Random Forest,10,LeBron James,0.0157,0.001
+MVP,2022,Random Forest,1,Giannis Antetokounmpo,0.8272,0.595
+MVP,2022,Random Forest,2,Nikola Jokić,0.8226,0.875
+MVP,2022,Random Forest,3,Joel Embiid,0.5716,0.706
+MVP,2022,Random Forest,4,Luka Dončić,0.1509,0.146
+MVP,2022,Random Forest,5,LeBron James,0.1,0.001
+MVP,2022,Random Forest,6,Trae Young,0.0793,0.0
+MVP,2022,Random Forest,7,Kevin Durant,0.0493,0.001
+MVP,2022,Random Forest,8,Ja Morant,0.0275,0.01
+MVP,2022,Random Forest,9,DeMar DeRozan,0.0141,0.001
+MVP,2022,Random Forest,10,Devin Booker,0.0113,0.216
+MVP,2023,Random Forest,1,Nikola Jokić,0.6869,0.674
+MVP,2023,Random Forest,2,Joel Embiid,0.5473,0.915
+MVP,2023,Random Forest,3,Luka Dončić,0.4335,0.01
+MVP,2023,Random Forest,4,Giannis Antetokounmpo,0.2848,0.606
+MVP,2023,Random Forest,5,Jimmy Butler,0.157,0.003
+MVP,2023,Random Forest,6,Damian Lillard,0.1163,0.0
+MVP,2023,Random Forest,7,Stephen Curry,0.1052,0.005
+MVP,2023,Random Forest,8,Shai Gilgeous-Alexander,0.0997,0.046
+MVP,2023,Random Forest,9,Jayson Tatum,0.0613,0.28
+MVP,2023,Random Forest,10,Anthony Davis,0.0476,0.0
+MVP,2024,Random Forest,1,Nikola Jokić,0.7138,0.935
+MVP,2024,Random Forest,2,Giannis Antetokounmpo,0.6489,0.194
+MVP,2024,Random Forest,3,Shai Gilgeous-Alexander,0.5848,0.646
+MVP,2024,Random Forest,4,Luka Dončić,0.5347,0.572
+MVP,2024,Random Forest,5,Domantas Sabonis,0.1519,0.003
+MVP,2024,Random Forest,6,Jalen Brunson,0.0558,0.143
+MVP,2024,Random Forest,7,Tyrese Haliburton,0.0434,0.0
+MVP,2024,Random Forest,8,LeBron James,0.0234,0.0
+MVP,2024,Random Forest,9,Stephen Curry,0.0224,0.0
+MVP,2024,Random Forest,10,Kevin Durant,0.017,0.001
+MVP,2025,Random Forest,1,Shai Gilgeous-Alexander,0.8771,0.913
+MVP,2025,Random Forest,2,Nikola Jokić,0.6884,0.787
+MVP,2025,Random Forest,3,Giannis Antetokounmpo,0.5854,0.47
+MVP,2025,Random Forest,4,Luka Dončić,0.0192,0.0
+MVP,2025,Random Forest,5,Jayson Tatum,0.0129,0.311
+MVP,2025,Random Forest,6,Donovan Mitchell,0.0096,0.074
+MVP,2025,Random Forest,7,Anthony Edwards,0.009,0.012
+MVP,2025,Random Forest,8,Stephen Curry,0.008,0.002
+MVP,2025,Random Forest,9,Anthony Davis,0.0072,0.0
+MVP,2025,Random Forest,10,Jimmy Butler,0.006,0.0
+MVP,2021,PPG baseline,1,Stephen Curry,0.1195,0.449
+MVP,2021,PPG baseline,2,Bradley Beal,0.1155,0.0
+MVP,2021,PPG baseline,3,Damian Lillard,0.1011,0.038
+MVP,2021,PPG baseline,4,Joel Embiid,0.0994,0.58
+MVP,2021,PPG baseline,5,Giannis Antetokounmpo,0.0971,0.345
+MVP,2021,PPG baseline,6,Luka Dončić,0.0948,0.042
+MVP,2021,PPG baseline,7,Zach LaVine,0.0931,0.0
+MVP,2021,PPG baseline,8,Zion Williamson,0.0908,0.0
+MVP,2021,PPG baseline,9,Kyrie Irving,0.0902,0.0
+MVP,2021,PPG baseline,10,Nikola Jokić,0.0873,0.961
+MVP,2022,PPG baseline,1,Joel Embiid,0.1115,0.706
+MVP,2022,PPG baseline,2,LeBron James,0.1097,0.001
+MVP,2022,PPG baseline,3,Giannis Antetokounmpo,0.1074,0.595
+MVP,2022,PPG baseline,4,Kevin Durant,0.1074,0.001
+MVP,2022,PPG baseline,5,Luka Dončić,0.0988,0.146
+MVP,2022,PPG baseline,6,Trae Young,0.0988,0.0
+MVP,2022,PPG baseline,7,DeMar DeRozan,0.096,0.001
+MVP,2022,PPG baseline,8,Ja Morant,0.0931,0.01
+MVP,2022,PPG baseline,9,Nikola Jokić,0.0914,0.875
+MVP,2022,PPG baseline,10,Jayson Tatum,0.0902,0.043
+MVP,2023,PPG baseline,1,Joel Embiid,0.1258,0.915
+MVP,2023,PPG baseline,2,Luka Dončić,0.1218,0.01
+MVP,2023,PPG baseline,3,Damian Lillard,0.1206,0.0
+MVP,2023,PPG baseline,4,Shai Gilgeous-Alexander,0.116,0.046
+MVP,2023,PPG baseline,5,Giannis Antetokounmpo,0.1143,0.606
+MVP,2023,PPG baseline,6,Jayson Tatum,0.1086,0.28
+MVP,2023,PPG baseline,7,Stephen Curry,0.1046,0.005
+MVP,2023,PPG baseline,8,Kevin Durant,0.1028,0.0
+MVP,2023,PPG baseline,9,LeBron James,0.1017,0.0
+MVP,2023,PPG baseline,10,Donovan Mitchell,0.0983,0.03
+MVP,2024,PPG baseline,1,Luka Dončić,0.1304,0.572
+MVP,2024,PPG baseline,2,Giannis Antetokounmpo,0.1103,0.194
+MVP,2024,PPG baseline,3,Shai Gilgeous-Alexander,0.1086,0.646
+MVP,2024,PPG baseline,4,Jalen Brunson,0.1006,0.143
+MVP,2024,PPG baseline,5,Devin Booker,0.0914,0.0
+MVP,2024,PPG baseline,6,Kevin Durant,0.0914,0.001
+MVP,2024,PPG baseline,7,Jayson Tatum,0.0902,0.087
+MVP,2024,PPG baseline,8,De'Aaron Fox,0.0885,0.0
+MVP,2024,PPG baseline,9,Donovan Mitchell,0.0885,0.0
+MVP,2024,PPG baseline,10,Stephen Curry,0.0873,0.0
+MVP,2025,PPG baseline,1,Shai Gilgeous-Alexander,0.1235,0.913
+MVP,2025,PPG baseline,2,Giannis Antetokounmpo,0.1103,0.47
+MVP,2025,PPG baseline,3,Nikola Jokić,0.1057,0.787
+MVP,2025,PPG baseline,4,Luka Dončić,0.0977,0.0
+MVP,2025,PPG baseline,5,Anthony Edwards,0.0942,0.012
+MVP,2025,PPG baseline,6,Jayson Tatum,0.0896,0.311
+MVP,2025,PPG baseline,7,Kevin Durant,0.0885,0.0
+MVP,2025,PPG baseline,8,Tyrese Maxey,0.0868,0.0
+MVP,2025,PPG baseline,9,Cade Cunningham,0.0856,0.012
+MVP,2025,PPG baseline,10,Jalen Brunson,0.0851,0.001
+DPOY,2021,Linear Regression,1,Rudy Gobert,0.156,0.928
+DPOY,2021,Linear Regression,2,Myles Turner,0.1265,0.006
+DPOY,2021,Linear Regression,3,Giannis Antetokounmpo,0.1011,0.024
+DPOY,2021,Linear Regression,4,Draymond Green,0.0652,0.152
+DPOY,2021,Linear Regression,5,Anthony Davis,0.0624,0.0
+DPOY,2021,Linear Regression,6,Joel Embiid,0.0602,0.014
+DPOY,2021,Linear Regression,7,Royce O'Neale,0.0601,0.0
+DPOY,2021,Linear Regression,8,Clint Capela,0.051,0.02
+DPOY,2021,Linear Regression,9,Ben Simmons,0.0469,0.574
+DPOY,2021,Linear Regression,10,Julius Randle,0.0458,0.0
+DPOY,2022,Linear Regression,1,Rudy Gobert,0.1038,0.272
+DPOY,2022,Linear Regression,2,Giannis Antetokounmpo,0.1004,0.116
+DPOY,2022,Linear Regression,3,Evan Mobley,0.095,0.0
+DPOY,2022,Linear Regression,4,Robert Williams,0.0901,0.016
+DPOY,2022,Linear Regression,5,Nikola Jokić,0.0886,0.0
+DPOY,2022,Linear Regression,6,Joel Embiid,0.0848,0.0
+DPOY,2022,Linear Regression,7,Al Horford,0.0629,0.006
+DPOY,2022,Linear Regression,8,Jayson Tatum,0.0616,0.0
+DPOY,2022,Linear Regression,9,Draymond Green,0.061,0.004
+DPOY,2022,Linear Regression,10,Luka Dončić,0.055,0.0
+DPOY,2023,Linear Regression,1,Anthony Davis,0.1119,0.0
+DPOY,2023,Linear Regression,2,Brook Lopez,0.1039,0.618
+DPOY,2023,Linear Regression,3,Giannis Antetokounmpo,0.09,0.028
+DPOY,2023,Linear Regression,4,Nic Claxton,0.0869,0.014
+DPOY,2023,Linear Regression,5,Jaren Jackson Jr.,0.0757,0.782
+DPOY,2023,Linear Regression,6,Joel Embiid,0.0708,0.014
+DPOY,2023,Linear Regression,7,Evan Mobley,0.0693,0.202
+DPOY,2023,Linear Regression,8,Kevin Durant,0.0626,0.0
+DPOY,2023,Linear Regression,9,Shai Gilgeous-Alexander,0.0612,0.0
+DPOY,2023,Linear Regression,10,Jayson Tatum,0.0582,0.0
+DPOY,2024,Linear Regression,1,Anthony Davis,0.1369,0.168
+DPOY,2024,Linear Regression,2,Victor Wembanyama,0.1365,0.495
+DPOY,2024,Linear Regression,3,Rudy Gobert,0.119,0.875
+DPOY,2024,Linear Regression,4,Nikola Jokić,0.0929,0.0
+DPOY,2024,Linear Regression,5,Chet Holmgren,0.0794,0.0
+DPOY,2024,Linear Regression,6,Shai Gilgeous-Alexander,0.0722,0.012
+DPOY,2024,Linear Regression,7,Kristaps Porziņģis,0.0695,0.0
+DPOY,2024,Linear Regression,8,Giannis Antetokounmpo,0.0691,0.006
+DPOY,2024,Linear Regression,9,Brook Lopez,0.0652,0.0
+DPOY,2024,Linear Regression,10,Derrick White,0.059,0.01
+DPOY,2025,Linear Regression,1,Victor Wembanyama,0.176,0.0
+DPOY,2025,Linear Regression,2,Giannis Antetokounmpo,0.0864,0.01
+DPOY,2025,Linear Regression,3,Anthony Davis,0.0844,0.0
+DPOY,2025,Linear Regression,4,Shai Gilgeous-Alexander,0.0806,0.006
+DPOY,2025,Linear Regression,5,Evan Mobley,0.074,0.57
+DPOY,2025,Linear Regression,6,Amen Thompson,0.0738,0.186
+DPOY,2025,Linear Regression,7,Nikola Jokić,0.0672,0.0
+DPOY,2025,Linear Regression,8,Brook Lopez,0.057,0.0
+DPOY,2025,Linear Regression,9,Isaiah Hartenstein,0.0569,0.0
+DPOY,2025,Linear Regression,10,Walker Kessler,0.0553,0.0
+DPOY,2021,Random Forest,1,Rudy Gobert,0.4758,0.928
+DPOY,2021,Random Forest,2,Nerlens Noel,0.3986,0.0
+DPOY,2021,Random Forest,3,Matisse Thybulle,0.3782,0.002
+DPOY,2021,Random Forest,4,Giannis Antetokounmpo,0.1212,0.024
+DPOY,2021,Random Forest,5,Nikola Jokić,0.1053,0.0
+DPOY,2021,Random Forest,6,Myles Turner,0.1003,0.006
+DPOY,2021,Random Forest,7,Draymond Green,0.0479,0.152
+DPOY,2021,Random Forest,8,Julius Randle,0.0422,0.0
+DPOY,2021,Random Forest,9,Clint Capela,0.0336,0.02
+DPOY,2021,Random Forest,10,Jimmy Butler,0.0255,0.004
+DPOY,2022,Random Forest,1,Nikola Jokić,0.4173,0.0
+DPOY,2022,Random Forest,2,Draymond Green,0.3664,0.004
+DPOY,2022,Random Forest,3,Robert Williams,0.2438,0.016
+DPOY,2022,Random Forest,4,Giannis Antetokounmpo,0.1632,0.116
+DPOY,2022,Random Forest,5,Rudy Gobert,0.1372,0.272
+DPOY,2022,Random Forest,6,Matisse Thybulle,0.1169,0.002
+DPOY,2022,Random Forest,7,Jaren Jackson Jr.,0.0839,0.198
+DPOY,2022,Random Forest,8,Al Horford,0.0622,0.006
+DPOY,2022,Random Forest,9,Myles Turner,0.0525,0.0
+DPOY,2022,Random Forest,10,Joel Embiid,0.0333,0.0
+DPOY,2023,Random Forest,1,Nikola Jokić,0.403,0.0
+DPOY,2023,Random Forest,2,Myles Turner,0.133,0.0
+DPOY,2023,Random Forest,3,Walker Kessler,0.1283,0.0
+DPOY,2023,Random Forest,4,Giannis Antetokounmpo,0.0971,0.028
+DPOY,2023,Random Forest,5,Brook Lopez,0.0937,0.618
+DPOY,2023,Random Forest,6,Jaren Jackson Jr.,0.091,0.782
+DPOY,2023,Random Forest,7,Evan Mobley,0.0679,0.202
+DPOY,2023,Random Forest,8,Jayson Tatum,0.0474,0.0
+DPOY,2023,Random Forest,9,Nic Claxton,0.047,0.014
+DPOY,2023,Random Forest,10,Anthony Davis,0.0403,0.0
+DPOY,2024,Random Forest,1,Nikola Jokić,0.5326,0.0
+DPOY,2024,Random Forest,2,Victor Wembanyama,0.3139,0.495
+DPOY,2024,Random Forest,3,Rudy Gobert,0.2313,0.875
+DPOY,2024,Random Forest,4,Anthony Davis,0.2185,0.168
+DPOY,2024,Random Forest,5,Chet Holmgren,0.1547,0.0
+DPOY,2024,Random Forest,6,Anthony Edwards,0.1003,0.0
+DPOY,2024,Random Forest,7,Brook Lopez,0.084,0.0
+DPOY,2024,Random Forest,8,Shai Gilgeous-Alexander,0.0752,0.012
+DPOY,2024,Random Forest,9,Walker Kessler,0.0567,0.0
+DPOY,2024,Random Forest,10,Isaiah Hartenstein,0.0503,0.0
+DPOY,2025,Random Forest,1,Victor Wembanyama,0.3129,0.0
+DPOY,2025,Random Forest,2,Shai Gilgeous-Alexander,0.2804,0.006
+DPOY,2025,Random Forest,3,Dyson Daniels,0.1258,0.394
+DPOY,2025,Random Forest,4,Amen Thompson,0.1109,0.186
+DPOY,2025,Random Forest,5,Nikola Jokić,0.1104,0.0
+DPOY,2025,Random Forest,6,Isaiah Hartenstein,0.1098,0.0
+DPOY,2025,Random Forest,7,Walker Kessler,0.0991,0.0
+DPOY,2025,Random Forest,8,Giannis Antetokounmpo,0.0732,0.01
+DPOY,2025,Random Forest,9,Ivica Zubac,0.0698,0.068
+DPOY,2025,Random Forest,10,Anthony Davis,0.0609,0.0
+DPOY,2021,Steals + blocks baseline,1,Myles Turner,0.0987,0.006
+DPOY,2021,Steals + blocks baseline,2,Rudy Gobert,0.0668,0.928
+DPOY,2021,Steals + blocks baseline,3,Nerlens Noel,0.0668,0.0
+DPOY,2021,Steals + blocks baseline,4,Anthony Davis,0.0541,0.0
+DPOY,2021,Steals + blocks baseline,5,Clint Capela,0.0477,0.02
+DPOY,2021,Steals + blocks baseline,6,Matisse Thybulle,0.0477,0.002
+DPOY,2021,Steals + blocks baseline,7,Robert Covington,0.0445,0.0
+DPOY,2021,Steals + blocks baseline,8,Chris Boucher,0.0414,0.0
+DPOY,2021,Steals + blocks baseline,9,Andre Drummond,0.0414,0.0
+DPOY,2021,Steals + blocks baseline,10,Draymond Green,0.0414,0.152
+DPOY,2022,Steals + blocks baseline,1,Myles Turner,0.0732,0.0
+DPOY,2022,Steals + blocks baseline,2,Jaren Jackson Jr.,0.0637,0.198
+DPOY,2022,Steals + blocks baseline,3,Robert Williams,0.0605,0.016
+DPOY,2022,Steals + blocks baseline,4,Robert Covington,0.0509,0.0
+DPOY,2022,Steals + blocks baseline,5,Rudy Gobert,0.0509,0.272
+DPOY,2022,Steals + blocks baseline,6,Matisse Thybulle,0.0509,0.002
+DPOY,2022,Steals + blocks baseline,7,Joel Embiid,0.0445,0.0
+DPOY,2022,Steals + blocks baseline,8,Mitchell Robinson,0.0445,0.0
+DPOY,2022,Steals + blocks baseline,9,Giannis Antetokounmpo,0.0414,0.116
+DPOY,2022,Steals + blocks baseline,10,Herbert Jones,0.0414,0.0
+DPOY,2023,Steals + blocks baseline,1,Jaren Jackson Jr.,0.0891,0.782
+DPOY,2023,Steals + blocks baseline,2,Nic Claxton,0.07,0.014
+DPOY,2023,Steals + blocks baseline,3,Anthony Davis,0.0605,0.0
+DPOY,2023,Steals + blocks baseline,4,Brook Lopez,0.0573,0.618
+DPOY,2023,Steals + blocks baseline,5,Myles Turner,0.0541,0.0
+DPOY,2023,Steals + blocks baseline,6,Joel Embiid,0.0477,0.014
+DPOY,2023,Steals + blocks baseline,7,Mitchell Robinson,0.0477,0.0
+DPOY,2023,Steals + blocks baseline,8,Walker Kessler,0.0477,0.0
+DPOY,2023,Steals + blocks baseline,9,Shai Gilgeous-Alexander,0.0445,0.0
+DPOY,2023,Steals + blocks baseline,10,OG Anunoby,0.0445,0.016
+DPOY,2024,Steals + blocks baseline,1,Victor Wembanyama,0.1146,0.495
+DPOY,2024,Steals + blocks baseline,2,Anthony Davis,0.0732,0.168
+DPOY,2024,Steals + blocks baseline,3,Daniel Gafford,0.0573,0.0
+DPOY,2024,Steals + blocks baseline,4,Shai Gilgeous-Alexander,0.0541,0.012
+DPOY,2024,Steals + blocks baseline,5,Chet Holmgren,0.0541,0.0
+DPOY,2024,Steals + blocks baseline,6,Walker Kessler,0.0541,0.0
+DPOY,2024,Steals + blocks baseline,7,Brook Lopez,0.0541,0.0
+DPOY,2024,Steals + blocks baseline,8,Scottie Barnes,0.0509,0.0
+DPOY,2024,Steals + blocks baseline,9,Rudy Gobert,0.0509,0.875
+DPOY,2024,Steals + blocks baseline,10,Jaren Jackson Jr.,0.0509,0.0
+DPOY,2025,Steals + blocks baseline,1,Victor Wembanyama,0.1178,0.0
+DPOY,2025,Steals + blocks baseline,2,Dyson Daniels,0.0796,0.394
+DPOY,2025,Steals + blocks baseline,3,Anthony Davis,0.07,0.0
+DPOY,2025,Steals + blocks baseline,4,Walker Kessler,0.0573,0.0
+DPOY,2025,Steals + blocks baseline,5,Myles Turner,0.0509,0.0
+DPOY,2025,Steals + blocks baseline,6,Shai Gilgeous-Alexander,0.0477,0.006
+DPOY,2025,Steals + blocks baseline,7,Jaren Jackson Jr.,0.0477,0.018
+DPOY,2025,Steals + blocks baseline,8,Amen Thompson,0.0477,0.186
+DPOY,2025,Steals + blocks baseline,9,Tari Eason,0.0445,0.0
+DPOY,2025,Steals + blocks baseline,10,Draymond Green,0.0414,0.308

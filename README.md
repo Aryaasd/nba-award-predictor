@@ -1,20 +1,83 @@
 # NBA Award Predictor
 
-CS 210 final project. We use historical NBA stats and a PostgreSQL database to predict the top 3 finishers for MVP and Defensive Player of the Year.
+Rutgers CS 210 group project. We are using NBA player stats to predict vote shares and the top three finishers for MVP and Defensive Player of the Year (DPOY).
 
 ## Team
-- Aryan Patel: database design, PostgreSQL, SQL queries
-- Darsh Jha: data collection, cleaning, feature preparation
-- Veer Patel: machine learning models, evaluation, visualization
 
-## Data
-Kaggle dataset "NBA Stats (1947-present)" by Sumitro Datta. Download the CSVs into `data/raw/`. They are not committed to the repo.
+- Aryan Patel: database and SQL
+- Darsh Jha: data cleaning and preparing stats
+- Veer Patel: models, checking results, and charts
 
-## Folders
-- `db/`: database schema and SQL
-- `data/`: raw and processed data
-- `notebooks/`: analysis and model notebooks
-- `reports/`: proposal, reports, meeting notes
+## How to run
 
-## Docs
-Handoff doc: https://claude.ai/artifact/5s1hLhzfhcPLTXTQJgNnp3
+Install the packages once from the project folder:
+
+```bash
+python3 -m pip install -r requirements.txt
+```
+
+To see predictions for the test seasons (2021-2025), run:
+
+```bash
+python3 models/evaluation.py
+```
+
+To see how each model fits the seasons it trained on (2016-2020), run:
+
+```bash
+python3 models/mvp_model.py
+python3 models/dpoy_model.py
+```
+
+The two award files print training results only. The models have already seen these seasons, so those scores don't tell us how well they predict new seasons. These commands don't change the saved results.
+
+`evaluation.py` trains both awards on 2016-2020, prints predictions for the separate 2021-2025 test seasons, and saves the results. Each command trains from scratch, so you don't need to run the award files before running evaluation.
+
+The terminal shows the actual and predicted top three for each season, plus a short score summary.
+
+## Files
+
+- `db/`: database setup, loading, checks, and exports
+- `data/processed/`: the original exports and Darsh's cleaned CSVs
+- `notebooks/preprocessing.ipynb`: data cleaning and preparing stats
+- `models/mvp_model.py`: trains MVP models and prints results for 2016-2020
+- `models/dpoy_model.py`: trains DPOY models and prints results for 2016-2020
+- `models/evaluation.py`: prints test predictions for 2021-2025 and saves the CSVs and charts
+
+The cleaned data is already included. You don't need to run PostgreSQL or the notebook to run the models.
+
+The code uses Pandas to read and organize data, scikit-learn to train models, and Matplotlib to draw charts. `Path` is built into Python and helps find the project files. Each award file runs from top to bottom. One shared function in `evaluation.py` calculates and prints the results.
+
+## What the models do
+
+We use Linear Regression and Random Forest to predict MVP and DPOY vote shares. A vote share shows how many voting points a player received out of the most they could receive.
+
+The models learn from 2016-2020. We then use them to predict 2021-2025 and compare their picks with the real results. We save the top 10 players for each season and show the predicted and actual top three.
+
+We also compare the models with two simple ways of ranking players: points per game for MVP, and steals plus blocks per game for DPOY.
+
+We check four things:
+
+- **MAE:** how far the predicted vote shares are from the real ones. Lower is better.
+- **Winner accuracy:** how often we picked the right winner.
+- **Winner in the top three:** how often the real winner was among our three picks.
+- **Top-three overlap:** how many of our three picks matched the real top three. Two correct picks out of three is 67%.
+
+These checks are in our proposal. The models use player stats to make predictions. They don't get the test seasons' voting results as hints.
+
+## Results
+
+Run `evaluation.py` to save these files in `reports/model_results/`:
+
+- `top_10.csv`: the top 10 picks for each award, model, and test season, with predicted and real vote shares
+- `top_three.csv`: our top three picks next to the real top three
+- `metrics.csv`: the four scores explained above
+- `mvp_comparison.png` and `dpoy_comparison.png`: charts comparing the models with the simple picks
+
+Running evaluation again replaces the old results. The two award files only print training results.
+
+We only test on five seasons, so one more correct winner changes accuracy by 20 percentage points. Most players get no votes, so we look at all four scores to judge the models.
+
+## Data source
+
+We use Sumitro Datta's "NBA Stats (1947-present)" dataset from Kaggle. The cleaned data is included in the repo. The original CSVs go in `data/raw/` and aren't included in Git.

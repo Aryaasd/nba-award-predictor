@@ -1,0 +1,7 @@
+award,model,mae,winner_accuracy_pct,winner_in_top_three_pct,top_three_overlap_pct
+MVP,Linear Regression,0.0244,60.0,80.0,73.3333
+MVP,Random Forest,0.0055,60.0,100.0,80.0
+MVP,PPG baseline,0.0291,40.0,40.0,60.0
+DPOY,Linear Regression,0.0163,20.0,40.0,33.3333
+DPOY,Random Forest,0.0115,20.0,40.0,26.6667
+DPOY,Steals + blocks baseline,0.0163,20.0,40.0,26.6667
