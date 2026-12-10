@@ -4,9 +4,10 @@ from sklearn.linear_model import LinearRegression
 from sklearn.ensemble import RandomForestRegressor
 from sklearn.preprocessing import StandardScaler
 
-# Read Darsh's cleaned data.
-folder = Path(__file__).resolve().parents[1]
-data = pd.read_csv(folder / "data/processed/dpoy_cleaned.csv")
+# Load data from Postgres
+
+from database import load_award_data
+data = load_award_data("dpoy")
 data = data.sort_values(["season", "player_id"])
 
 # Use the stats Darsh selected.
