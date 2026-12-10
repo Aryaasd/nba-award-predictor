@@ -68,6 +68,7 @@ The terminal shows the actual and predicted top three for each season, plus a sh
 - `models/mvp_model.py`: trains MVP models and prints results for 2016-2020
 - `models/dpoy_model.py`: trains DPOY models and prints results for 2016-2020
 - `models/evaluation.py`: prints test predictions for 2021-2025 and saves the CSVs and charts
+- `reports/model_results/`: predictions, scores, feature importance, and charts
 - `models/database.py`: connects to PostgreSQL, loads model data and saves predictions
 - `db/features.sql`: engineered features as views
 - `db/predictions.sql`: table for model predictions
@@ -86,12 +87,16 @@ We also compare the models with two simple ways of ranking players: points per g
 
 We check four things:
 
-- **MAE:** how far the predicted vote shares are from the real ones. Lower is better.
+- **MAE:** how far the predicted vote shares are from the real ones. Lower is better. We report it for all test players, actual vote-getters, and each method's predicted top 10 per season. The top-10 score averages the picks across all five test seasons. Each method can pick different players.
 - **Winner accuracy:** how often we picked the right winner.
 - **Winner in the top three:** how often the real winner was among our three picks.
 - **Top-three overlap:** how many of our three picks matched the real top three. Two correct picks out of three is 67%.
 
 These checks are in our proposal. The models use player stats to make predictions. They don't get the test seasons' voting results as hints.
+
+We use Random Forest's built-in importance scores to show the top 10 stats for MVP and DPOY.
+
+For DPOY, we compare our picks with the actual votes and look at the stats of players we picked incorrectly or missed.
 
 ## Results
 
@@ -99,7 +104,8 @@ Run `evaluation.py` to save these files in `reports/model_results/`:
 
 - `top_10.csv`: the top 10 picks for each award, model, and test season, with predicted and real vote shares
 - `top_three.csv`: our top three picks next to the real top three
-- `metrics.csv`: the four scores explained above
+- `metrics.csv`: overall MAE, vote-getter MAE, predicted top-10 MAE, and the three ranking scores
+- `mvp_feature_importance.png` and `dpoy_feature_importance.png`: top 10 stats for Random Forest, with one chart per award
 - `mvp_comparison.png` and `dpoy_comparison.png`: charts comparing the models with the simple picks
 
 Running evaluation again replaces the old results. The two award files only print training results.

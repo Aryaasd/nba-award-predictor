@@ -22,12 +22,12 @@ def show_results(award, data, baseline_stat, baseline_name, training=False):
             players["score"] = players[baseline_stat]
 
         # MAE is the total prediction error divided by the number of players.
-        total_error = 0
-        for i in range(len(players)):
-            actual_share = players["vote_share"].iloc[i]
-            predicted_share = players["predicted_share"].iloc[i]
-            total_error += abs(actual_share - predicted_share)
-        mae = total_error / len(players)
+        players["absolute_error"] = (players["vote_share"] - players["predicted_share"]).abs()
+        mae = players["absolute_error"].mean()
+        voters = players[players["vote_share"] > 0]
+        voter_mae = voters["absolute_error"].mean()
+        assert len(voters) > 0 and (voters["vote_share"] > 0).all()
+        top_ten_errors = []
 
         correct_winners = 0
         winners_in_top_three = 0
@@ -57,8 +57,10 @@ def show_results(award, data, baseline_stat, baseline_name, training=False):
                 "correct_players": overlap
             })
 
-            # Keep only the top 10 in the saved predictions.
+            # Use the same ten rows for the prediction report and MAE.
             ranked = ranked.head(10)
+            assert len(ranked) == 10
+            top_ten_errors.extend(ranked["absolute_error"])
             for i in range(len(ranked)):
                 top_ten.append({
                     "award": award, "season": season, "model": model, "rank": i + 1,
@@ -67,8 +69,11 @@ def show_results(award, data, baseline_stat, baseline_name, training=False):
                     "actual_share": ranked["vote_share"].iloc[i]
                 })
 
+        top_ten_mae = sum(top_ten_errors) / len(top_ten_errors)
+
         metrics.append({
             "award": award, "model": model, "mae": mae,
+            "mae_vote_getters": voter_mae, "mae_top_10": top_ten_mae,
             "winner_accuracy_pct": correct_winners / len(seasons) * 100,
             "winner_in_top_three_pct": winners_in_top_three / len(seasons) * 100,
             "top_three_overlap_pct": correct_players / (len(seasons) * 3) * 100
@@ -93,6 +98,8 @@ def show_results(award, data, baseline_stat, baseline_name, training=False):
     print("\n" + award + " summary:")
     for row in metrics:
         print("  " + row["model"] + ": MAE", round(row["mae"], 4),
+              "| vote-getter MAE", round(row["mae_vote_getters"], 4),
+              "| top-10 MAE", round(row["mae_top_10"], 4),
               "| winner", str(round(row["winner_accuracy_pct"])) + "%",
               "| winner in top three", str(round(row["winner_in_top_three_pct"])) + "%",
               "| top-three overlap", str(round(row["top_three_overlap_pct"])) + "%")
@@ -159,4 +166,22 @@ if __name__ == "__main__":
         plt.tight_layout(rect=[0, .05, 1, 1])
         plt.savefig(folder / (award.lower() + "_comparison.png"), dpi=160)
         plt.close()
-    print("\nSaved results and two charts in reports/model_results/")
+
+    # Plot the ten highest importance scores from each fitted forest.
+    for award, award_model in [("MVP", mvp_model), ("DPOY", dpoy_model)]:
+        importance = pd.DataFrame({
+            "feature": award_model.features,
+            "score": award_model.forest_model.feature_importances_
+        })
+        top = importance.sort_values(["score", "feature"], ascending=[False, True]).head(10)
+
+        fig, ax = plt.subplots(figsize=(8, 5))
+        ax.barh(top["feature"], top["score"], color="steelblue")
+        ax.invert_yaxis()
+        ax.set_title(award + " - Random Forest top 10 features")
+        ax.set_xlabel("Feature importance")
+        fig.tight_layout()
+        fig.savefig(folder / (award.lower() + "_feature_importance.png"), dpi=160)
+        plt.close(fig)
+
+    print("\nSaved results and charts in reports/model_results/")

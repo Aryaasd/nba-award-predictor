@@ -1,7 +1,7 @@
-award,model,mae,winner_accuracy_pct,winner_in_top_three_pct,top_three_overlap_pct
-MVP,Linear Regression,0.0244,60.0,80.0,73.3333
-MVP,Random Forest,0.0055,60.0,100.0,80.0
-MVP,PPG baseline,0.0291,40.0,40.0,60.0
-DPOY,Linear Regression,0.0163,20.0,40.0,33.3333
-DPOY,Random Forest,0.0115,20.0,40.0,26.6667
-DPOY,Steals + blocks baseline,0.0163,20.0,40.0,26.6667
+award,model,mae,mae_vote_getters,mae_top_10,winner_accuracy_pct,winner_in_top_three_pct,top_three_overlap_pct
+MVP,Linear Regression,0.0244,0.1832,0.2143,60.0,80.0,73.3333
+MVP,Random Forest,0.0055,0.0903,0.1122,60.0,100.0,80.0
+MVP,PPG baseline,0.0291,0.2052,0.2227,40.0,40.0,60.0
+DPOY,Linear Regression,0.0163,0.1361,0.1461,20.0,40.0,33.3333
+DPOY,Random Forest,0.0115,0.1416,0.1752,20.0,40.0,26.6667
+DPOY,Steals + blocks baseline,0.0163,0.1394,0.1317,20.0,40.0,26.6667
