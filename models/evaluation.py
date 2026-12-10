@@ -117,6 +117,26 @@ if __name__ == "__main__":
     pd.DataFrame(mvp_top_three + dpoy_top_three).to_csv(folder / "top_three.csv", index=False)
     metrics.round(4).to_csv(folder / "metrics.csv", index=False)
 
+
+
+
+    # Save every test prediction into PostgreSQL
+    from database import save_predictions
+    predictions = []
+    awards = [("nba mvp", mvp_model, "PPG baseline"),
+              ("nba dpoy", dpoy_model, "Steals + blocks baseline")]
+    for award, award_model, baseline_name in awards:
+        for model in ["Linear Regression", "Random Forest", baseline_name]:
+            part = award_model.test[["season", "player_id"]].copy()
+            part["award"] = award
+            part["model"] = model
+            part["predicted_share"] = award_model.test[model].clip(0, 1)
+            predictions.append(part)
+    save_predictions(pd.concat(predictions))
+    print("Saved predictions to the model_predictions table")
+
+
+
     # Make a bar chart for each award, like the chart in Lab 3.
     for award in ["MVP", "DPOY"]:
         summary = metrics[metrics["award"] == award]
