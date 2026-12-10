@@ -5,7 +5,7 @@ Rutgers CS 210 group project. We are using NBA player stats to predict vote shar
 ## Team
 
 - Aryan Patel: database and SQL
-- Darsh Jha: data cleaning and preparing stats
+- Darsh Jha: data cleaning, preparing stats, exploratory data analysis
 - Veer Patel: models, checking results, and charts
 
 ## How to run
@@ -35,6 +35,14 @@ The two award files print training results only. The models have already seen th
 
 The terminal shows the actual and predicted top three for each season, plus a short score summary.
 
+To generate the exploratory data analysis charts, run:
+
+```bash
+python3 models/plot.py
+```
+
+This script generates two visualizations comparing team win percentage and award vote share for MVP and DPOY. The charts are saved in `reports/eda_results/`.
+
 ## Files
 
 - `db/`: database setup, loading, checks, and exports
@@ -43,6 +51,8 @@ The terminal shows the actual and predicted top three for each season, plus a sh
 - `models/mvp_model.py`: trains MVP models and prints results for 2016-2020
 - `models/dpoy_model.py`: trains DPOY models and prints results for 2016-2020
 - `models/evaluation.py`: prints test predictions for 2021-2025 and saves the CSVs and charts
+- `models/plot.py`: generates exploratory data analysis charts
+- `reports/eda_results/`: contains scatterplots and a grouped bar chart comparing team success and award vote share
 
 The cleaned data is already included. You don't need to run PostgreSQL or the notebook to run the models.
 
@@ -77,6 +87,17 @@ Run `evaluation.py` to save these files in `reports/model_results/`:
 Running evaluation again replaces the old results. The two award files only print training results.
 
 We only test on five seasons, so one more correct winner changes accuracy by 20 percentage points. Most players get no votes, so we look at all four scores to judge the models.
+
+## Exploratory Data Analysis
+
+We created two visualizations to explore the relationship between team success and award voting for MVP and DPOY.
+
+- `team_win_scatterplot.png`: shows the relationship between team win percentage and individual player vote share. The correlations are 0.171 for MVP and 0.146 for DPOY, indicating a weak positive relationship.
+- `team_win_vs_vote_share.png`: compares average vote share across five team win percentage ranges. Players on teams winning at least 70% of their games averaged 5.96% MVP vote share and 5.40% DPOY vote share.
+
+The results suggest that team success is associated with award voting, but individual player performance and other factors are also important.
+
+Both visualizations are saved in `reports/eda_results/`.
 
 ## Data source
 
