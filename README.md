@@ -19,8 +19,8 @@ The models read their data from a local PostgreSQL database called `nba_awards`,
 **Mac** (with [Homebrew](https://brew.sh)):
 
 ```bash
-brew install postgresql@14
-brew services start postgresql@14
+brew install postgresql@17
+brew services start postgresql@17
 ```
 
 **Windows:** install PostgreSQL 14 from [postgresql.org/download](https://www.postgresql.org/download/windows/) and remember the password you set for the `postgres` user. Add PostgreSQL's `bin` folder (for example `C:\Program Files\PostgreSQL\14\bin`) to your PATH so `psql` and `createdb` work in the terminal.
