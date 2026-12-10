@@ -1,9 +1,10 @@
+import os
 import pandas as pd
 from sqlalchemy import create_engine, text
 
 #connect to Postgre database and load model data
 
-DATABASE_URL = "postgresql+psycopg2:///nba_awards"
+DATABASE_URL = os.environ.get("DATABASE_URL", "postgresql+psycopg2:///nba_awards")
 engine = create_engine(DATABASE_URL)
 
 #pulled from features view
