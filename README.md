@@ -8,7 +8,32 @@ Rutgers CS 210 group project. We are using NBA player stats to predict vote shar
 - Darsh Jha: data cleaning and preparing stats
 - Veer Patel: models, checking results, and charts
 
+
+
+## Database setup
+
+The models read their data from a local PostgreSQL database called `nba_awards`.
+
+1. Install PostgreSQL (we used version 14) and make sure it is running.
+2. Download the Kaggle dataset "NBA Stats (1947-present)" and put the CSVs in `data/raw/`.
+3. From the project folder, create and fill the database:
+
+```bash
+createdb nba_awards
+psql -d nba_awards -f db/schema.sql
+psql -d nba_awards -f db/load_data.sql
+psql -d nba_awards -f db/views.sql
+psql -d nba_awards -f db/features.sql
+psql -d nba_awards -f db/predictions.sql
+```
+
+No username or password is needed. The code connects to the local database as your own user.
+
+Run `db/quality_checks.sql` to check the data and `db/analysis_queries.sql` for the analysis queries. The schema is shown in `reports/figures/er_diagram.png`.
+
+
 ## How to run
+
 
 Install the packages once from the project folder:
 
@@ -44,8 +69,11 @@ The terminal shows the actual and predicted top three for each season, plus a sh
 - `models/dpoy_model.py`: trains DPOY models and prints results for 2016-2020
 - `models/evaluation.py`: prints test predictions for 2021-2025 and saves the CSVs and charts
 - `reports/model_results/`: predictions, scores, feature importance, and charts
+- `models/database.py`: connects to PostgreSQL, loads model data and saves predictions
+- `db/features.sql`: engineered features as views
+- `db/predictions.sql`: table for model predictions
+- `db/analysis_queries.sql`: advanced SQL queries on results and award winners
 
-The cleaned data is already included. You don't need to run PostgreSQL or the notebook to run the models.
 
 The code uses Pandas to read and organize data, scikit-learn to train models, and Matplotlib to draw charts. `Path` is built into Python and helps find the project files. Each award file runs from top to bottom. One shared function in `evaluation.py` calculates and prints the results.
 
