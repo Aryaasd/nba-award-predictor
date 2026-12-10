@@ -10,7 +10,7 @@ Rutgers CS 210 group project. We are using NBA player stats to predict vote shar
 
 ## Database setup
 
-The models read their data from a local PostgreSQL database called `nba_awards`.
+The models read their data from a local PostgreSQL database called `nba_awards`, so build the database first. Run every command from the `nba-award-predictor` folder.
 
 1. Install PostgreSQL and start it. On Mac with Homebrew:
 
@@ -21,8 +21,15 @@ brew services start postgresql@17
 
 On Windows, use the installer from [postgresql.org/download](https://www.postgresql.org/download/). We used versions 14 and 17; any recent version works.
 
-2. Download the Kaggle dataset [NBA Stats (1947-present)](https://www.kaggle.com/datasets/sumitrodatta/nba-aba-baa-stats) and put the CSVs in `data/raw/`. The database uses `Player Per Game.csv`, `Advanced.csv`, `Player Award Shares.csv` and `Team Summaries.csv`.
-3. From the project folder, create and fill the database:
+2. Check that the raw data is there. The four CSVs the database needs are included in the repo:
+
+```bash
+ls data/raw
+```
+
+You should see `Advanced.csv`, `Player Award Shares.csv`, `Player Per Game.csv` and `Team Summaries.csv`. They come from the Kaggle dataset [NBA Stats (1947-present)](https://www.kaggle.com/datasets/sumitrodatta/nba-aba-baa-stats).
+
+3. Create and fill the database, in this order:
 
 ```bash
 createdb nba_awards
@@ -32,6 +39,8 @@ psql -d nba_awards -f db/views.sql
 psql -d nba_awards -f db/features.sql
 psql -d nba_awards -f db/predictions.sql
 ```
+
+`load_data.sql` should print `COPY 33829`, `COPY 33829`, `COPY 3465` and `COPY 1938`. If it prints `COPY 0` or an error, the CSVs are missing from `data/raw/`.
 
 No username or password is needed. The code connects to the local database as your own user. If your database needs a password, set `DATABASE_URL` (for example `postgresql+psycopg2://postgres:PASSWORD@localhost/nba_awards`) before running the code.
 
@@ -143,4 +152,4 @@ Both visualizations are saved in `reports/eda_results/`.
 
 ## Data source
 
-We use Sumitro Datta's "NBA Stats (1947-present)" dataset from Kaggle. The cleaned data is included in the repo. The original CSVs go in `data/raw/` and aren't included in Git.
+We use Sumitro Datta's "NBA Stats (1947-present)" dataset from Kaggle (CC0 license). The four raw CSVs we use are in `data/raw/`, and the cleaned exports are in `data/processed/`.
