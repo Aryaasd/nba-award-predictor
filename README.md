@@ -8,14 +8,20 @@ Rutgers CS 210 group project. We are using NBA player stats to predict vote shar
 - Darsh Jha: data cleaning, preparing stats, exploratory data analysis
 - Veer Patel: models, checking results, and charts
 
-
-
 ## Database setup
 
 The models read their data from a local PostgreSQL database called `nba_awards`.
 
-1. Install PostgreSQL (we used version 14) and make sure it is running.
-2. Download the Kaggle dataset "NBA Stats (1947-present)" and put the CSVs in `data/raw/`.
+1. Install PostgreSQL and start it. On Mac with Homebrew:
+
+```bash
+brew install postgresql@17
+brew services start postgresql@17
+```
+
+On Windows, use the installer from [postgresql.org/download](https://www.postgresql.org/download/). We used versions 14 and 17; any recent version works.
+
+2. Download the Kaggle dataset [NBA Stats (1947-present)](https://www.kaggle.com/datasets/sumitrodatta/nba-aba-baa-stats) and put the CSVs in `data/raw/`. The database uses `Player Per Game.csv`, `Advanced.csv`, `Player Award Shares.csv` and `Team Summaries.csv`.
 3. From the project folder, create and fill the database:
 
 ```bash
@@ -27,19 +33,21 @@ psql -d nba_awards -f db/features.sql
 psql -d nba_awards -f db/predictions.sql
 ```
 
-No username or password is needed. The code connects to the local database as your own user.
+No username or password is needed. The code connects to the local database as your own user. If your database needs a password, set `DATABASE_URL` (for example `postgresql+psycopg2://postgres:PASSWORD@localhost/nba_awards`) before running the code.
 
 Run `db/quality_checks.sql` to check the data and `db/analysis_queries.sql` for the analysis queries. The schema is shown in `reports/figures/er_diagram.png`.
 
-
 ## How to run
-
 
 Install the packages once from the project folder:
 
 ```bash
-python3 -m pip install -r requirements.txt
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
 ```
+
+Run `source .venv/bin/activate` again whenever you open a new terminal.
 
 To see predictions for the test seasons (2021-2025), run:
 

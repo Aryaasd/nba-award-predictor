@@ -1,3 +1,6 @@
+# Python packages: pip install -r requirements.txt
+# Also needs PostgreSQL (not a pip package). Mac: brew install postgresql@17 && brew services start postgresql@17
+# Windows: https://www.postgresql.org/download/  (see README for building the database)
 pandas
 scikit-learn
 matplotlib
