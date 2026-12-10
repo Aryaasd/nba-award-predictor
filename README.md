@@ -8,7 +8,32 @@ Rutgers CS 210 group project. We are using NBA player stats to predict vote shar
 - Darsh Jha: data cleaning, preparing stats, exploratory data analysis
 - Veer Patel: models, checking results, and charts
 
+
+
+## Database setup
+
+The models read their data from a local PostgreSQL database called `nba_awards`.
+
+1. Install PostgreSQL (we used version 14) and make sure it is running.
+2. Download the Kaggle dataset "NBA Stats (1947-present)" and put the CSVs in `data/raw/`.
+3. From the project folder, create and fill the database:
+
+```bash
+createdb nba_awards
+psql -d nba_awards -f db/schema.sql
+psql -d nba_awards -f db/load_data.sql
+psql -d nba_awards -f db/views.sql
+psql -d nba_awards -f db/features.sql
+psql -d nba_awards -f db/predictions.sql
+```
+
+No username or password is needed. The code connects to the local database as your own user.
+
+Run `db/quality_checks.sql` to check the data and `db/analysis_queries.sql` for the analysis queries. The schema is shown in `reports/figures/er_diagram.png`.
+
+
 ## How to run
+
 
 Install the packages once from the project folder:
 
@@ -53,8 +78,12 @@ This script generates two visualizations comparing team win percentage and award
 - `models/evaluation.py`: prints test predictions for 2021-2025 and saves the CSVs and charts
 - `models/plot.py`: generates exploratory data analysis charts
 - `reports/eda_results/`: contains scatterplots and a grouped bar chart comparing team success and award vote share
+- `reports/model_results/`: predictions, scores, feature importance, and charts
+- `models/database.py`: connects to PostgreSQL, loads model data and saves predictions
+- `db/features.sql`: engineered features as views
+- `db/predictions.sql`: table for model predictions
+- `db/analysis_queries.sql`: advanced SQL queries on results and award winners
 
-The cleaned data is already included. You don't need to run PostgreSQL or the notebook to run the models.
 
 The code uses Pandas to read and organize data, scikit-learn to train models, and Matplotlib to draw charts. `Path` is built into Python and helps find the project files. Each award file runs from top to bottom. One shared function in `evaluation.py` calculates and prints the results.
 
@@ -68,12 +97,16 @@ We also compare the models with two simple ways of ranking players: points per g
 
 We check four things:
 
-- **MAE:** how far the predicted vote shares are from the real ones. Lower is better.
+- **MAE:** how far the predicted vote shares are from the real ones. Lower is better. We report it for all test players, actual vote-getters, and each method's predicted top 10 per season. The top-10 score averages the picks across all five test seasons. Each method can pick different players.
 - **Winner accuracy:** how often we picked the right winner.
 - **Winner in the top three:** how often the real winner was among our three picks.
 - **Top-three overlap:** how many of our three picks matched the real top three. Two correct picks out of three is 67%.
 
 These checks are in our proposal. The models use player stats to make predictions. They don't get the test seasons' voting results as hints.
+
+We use Random Forest's built-in importance scores to show the top 10 stats for MVP and DPOY.
+
+For DPOY, we compare our picks with the actual votes and look at the stats of players we picked incorrectly or missed.
 
 ## Results
 
@@ -81,7 +114,8 @@ Run `evaluation.py` to save these files in `reports/model_results/`:
 
 - `top_10.csv`: the top 10 picks for each award, model, and test season, with predicted and real vote shares
 - `top_three.csv`: our top three picks next to the real top three
-- `metrics.csv`: the four scores explained above
+- `metrics.csv`: overall MAE, vote-getter MAE, predicted top-10 MAE, and the three ranking scores
+- `mvp_feature_importance.png` and `dpoy_feature_importance.png`: top 10 stats for Random Forest, with one chart per award
 - `mvp_comparison.png` and `dpoy_comparison.png`: charts comparing the models with the simple picks
 
 Running evaluation again replaces the old results. The two award files only print training results.
